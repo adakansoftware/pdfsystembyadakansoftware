@@ -1,0 +1,7 @@
+teklif_gecmisi/
+__pycache__/
+build/
+dist/
+*.spec
+test_*.pdf
+*.pyc
